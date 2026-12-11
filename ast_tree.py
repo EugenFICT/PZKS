@@ -1,4 +1,3 @@
-"""Спільний модуль для ЛР2–6: бінарне дерево виразу, парсер, друк, ярусна форма, малювання."""
 from dataclasses import dataclass
 from typing import Optional
 
